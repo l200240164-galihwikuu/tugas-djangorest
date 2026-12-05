@@ -1,6 +1,7 @@
 
 import Link from "next/link";
 import { getProfilSekolah } from "@/services/sekolahService";
+import { getMediaUrl } from "@/services/akademikService";
 
 export default async function Footer() {
   const sekolah = await getProfilSekolah();
@@ -8,16 +9,33 @@ export default async function Footer() {
   return (
     <footer className="footer">
       <div className="container footer-content">
+
+        {/* IDENTITAS SEKOLAH */}
         <div className="footer-about">
+          {sekolah?.logo && (
+            <img
+              src={getMediaUrl(sekolah.logo)}
+              alt="Logo Sekolah"
+              className="footer-logo"
+            />
+          )}
+
           <h3>{sekolah?.nama_sekolah || "Website Sekolah"}</h3>
-          <p>
-            {sekolah?.deskripsi ||
-              "Website resmi sekolah sebagai media informasi dan komunikasi."}
-          </p>
+          
+          <div className="footer-contact-item">
+            <span className="footer-icon">☎</span>
+            <span>{sekolah?.nomor_telepon || "-"}</span>
+          </div>
+
+          <div className="footer-contact-item">
+            <span className="footer-icon">✉</span>
+            <span>{sekolah?.email || "-"}</span>
+          </div>
         </div>
 
+        {/* NAVIGASI */}
         <div className="footer-navigation">
-          <h4>Navigasi</h4>
+          <h4>Profil</h4>
           <Link href="/">Beranda</Link>
           <Link href="/profil">Profil Sekolah</Link>
           <Link href="/berita">Berita</Link>
@@ -25,19 +43,24 @@ export default async function Footer() {
           <Link href="/kontak">Kontak</Link>
         </div>
 
+        {/* ALAMAT */}
         <div className="footer-contact">
-          <h4>Hubungi Kami</h4>
-          <p>Email: {sekolah?.email || "-"}</p>
-          <p>Telepon: {sekolah?.nomor_telepon || "-"}</p>
-          <p>Alamat: {sekolah?.alamat || "-"}</p>
+          <h4>Alamat</h4>
+          <p className="footer-address">
+            {sekolah?.alamat || "-"}
+          </p>
         </div>
+
       </div>
 
+      {/* COPYRIGHT */}
       <div className="footer-bottom">
         <div className="container">
-          © {new Date().getFullYear()}{" "}
-          {sekolah?.nama_sekolah || "Website Sekolah"}.
-          Seluruh hak cipta dilindungi.
+          <p>
+            © {new Date().getFullYear()}{" "}
+            {sekolah?.nama_sekolah || "Website Sekolah"}.
+            Seluruh hak cipta dilindungi.
+          </p>
         </div>
       </div>
     </footer>

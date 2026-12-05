@@ -7,20 +7,27 @@ import { getBerita } from "@/services/beritaService";
 import { getMediaUrl } from "@/services/akademikService";
 
 export default function BeritaList({ beritaAwal }) {
-  const [berita, setBerita] = useState(beritaAwal);
+  const [berita, setBerita] = useState(beritaAwal || []);
   const [keyword, setKeyword] = useState("");
   const [loading, setLoading] = useState(false);
 
+  // Fungsi pencarian berita
   async function handleSearch(event) {
     event.preventDefault();
     setLoading(true);
 
-    const hasil = await getBerita(keyword);
-    setBerita(hasil);
-
-    setLoading(false);
+    try {
+      const hasil = await getBerita(keyword);
+      setBerita(Array.isArray(hasil) ? hasil : []);
+    } catch (error) {
+      console.error("Gagal mencari berita:", error);
+      setBerita([]);
+    } finally {
+      setLoading(false);
+    }
   }
 
+  // Format tanggal
   function formatTanggal(tanggal) {
     if (!tanggal) return "Tanggal belum tersedia";
 
@@ -32,50 +39,77 @@ export default function BeritaList({ beritaAwal }) {
   }
 
   return (
-    <>
-      <form className="news-search" onSubmit={handleSearch}>
-        <input
-          type="text"
-          placeholder="Cari berita sekolah..."
-          value={keyword}
-          onChange={(event) => setKeyword(event.target.value)}
-        />
+    <div className="news-list-container">
 
-        <button type="submit" disabled={loading}>
-          {loading ? "Mencari..." : "Cari"}
-        </button>
-      </form>
+      {/* HEADER DAN PENCARIAN STICKY */}
+      <div className="news-list-toolbar">
+        <div className="section-heading">
+          <div>
+            <span className="section-label">KABAR SEKOLAH</span>
+            <h2>Semua Berita</h2>
+            <p>
+              Temukan informasi terbaru seputar kegiatan sekolah.
+            </p>
+          </div>
+        </div>
 
+        <form className="news-search" onSubmit={handleSearch}>
+          <input
+            type="text"
+            placeholder="Cari judul berita..."
+            value={keyword}
+            onChange={(event) => setKeyword(event.target.value)}
+          />
+
+          <button type="submit" disabled={loading}>
+            {loading ? "Mencari..." : "Cari"}
+          </button>
+        </form>
+      </div>
+
+      {/* DAFTAR CARD BERITA */}
       {berita.length > 0 ? (
-        <div className="news-grid">
+        <div className="news-list">
           {berita.map((item) => (
-            <article className="news-card" key={item.id}>
-              {item.gambar ? (
-                <img
-                  src={getMediaUrl(item.gambar)}
-                  alt={item.judul}
-                  className="news-image"
-                />
-              ) : (
-                <div className="news-placeholder">Berita Sekolah</div>
-              )}
+            <Link
+              key={item.id}
+              href={`/berita/${item.slug}`}
+              passHref
+              className="news-list-card-link"
+            >
+              <article className="news-list-card">
 
-              <div className="news-body">
-                <span className="news-date">
-                  {formatTanggal(item.tanggal_publikasi)}
-                </span>
+                {/* GAMBAR BERITA */}
+                <div className="news-list-image-wrapper">
+                  {item.gambar ? (
+                    <img
+                      src={getMediaUrl(item.gambar)}
+                      alt={item.judul}
+                      className="news-list-image"
+                    />
+                  ) : (
+                    <div className="news-list-placeholder">
+                      Berita Sekolah
+                    </div>
+                  )}
+                </div>
 
-                <h3>{item.judul}</h3>
-                <p>{item.ringkasan}</p>
+                {/* INFORMASI BERITA */}
+                <div className="news-list-body">
+                  <span className="news-list-date">
+                    {formatTanggal(item.tanggal_publikasi)}
+                  </span>
 
-                <Link
-                  href={`/berita/${item.slug}`}
-                  className="news-link"
-                >
-                  Baca Selengkapnya →
-                </Link>
-              </div>
-            </article>
+                  <h3>{item.judul}</h3>
+
+                  <p>
+                    {item.ringkasan ||
+                      "Baca berita selengkapnya untuk mengetahui informasi lebih lanjut."}
+                  </p>
+                </div>
+
+              </article>
+            </Link>
           ))}
         </div>
       ) : (
@@ -85,6 +119,7 @@ export default function BeritaList({ beritaAwal }) {
             : "Berita tidak ditemukan."}
         </p>
       )}
-    </>
+
+    </div>
   );
 }

@@ -26,28 +26,10 @@ export default async function ProfilPage() {
 
       <section className="profile-section">
         <div className="container">
-          <div className="profile-identity">
-            <div className="profile-logo">
-              {sekolah.logo ? (
-                <img src={getMediaUrl(sekolah.logo)} alt={`Logo ${sekolah.nama_sekolah}`} />
-              ) : (
-                <div className="profile-logo-placeholder">
-                  {sekolah.nama_singkat?.charAt(0) || "S"}
-                </div>
-              )}
-            </div>
-
-            <div>
-              <span className="section-label">IDENTITAS SEKOLAH</span>
-              <h2>{sekolah.nama_sekolah}</h2>
-              <p>{sekolah.alamat || "Alamat belum tersedia."}</p>
-            </div>
-          </div>
 
           <div className="profile-intro">
-            <span className="section-label">SAMBUTAN SEKOLAH</span>
-            <h2>Tentang Sekolah</h2>
-            <p>{sekolah.deskripsi || "Deskripsi sekolah belum tersedia."}</p>
+            <h2>TENTANG KAMI</h2>
+            <p>{sekolah.tentang_sekolah || "Deskripsi sekolah belum tersedia."}</p>
           </div>
 
           <div className="profile-history">

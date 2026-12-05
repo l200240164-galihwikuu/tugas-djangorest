@@ -3,6 +3,32 @@ import Link from "next/link";
 import { getProfilSekolah } from "@/services/sekolahService";
 import { getBerita } from "@/services/beritaService";
 import { getFasilitas, getMediaUrl } from "@/services/akademikService";
+import HeroCarousel from "@/components/HeroCarousel";
+
+function formatTanggal(tanggal) {
+  if (!tanggal) return "Tanggal belum tersedia";
+
+  return new Date(tanggal).toLocaleDateString("id-ID", {
+    weekday: "short",
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });
+}
+
+function NewsImage({ item, className = "" }) {
+  return item.gambar ? (
+    <img
+      src={getMediaUrl(item.gambar)}
+      alt={item.judul}
+      className={className}
+    />
+  ) : (
+    <div className={`${className} news-placeholder`}>
+      Berita Sekolah
+    </div>
+  );
+}
 
 export default async function Home() {
   const [sekolah, beritaData, fasilitasData] = await Promise.all([
@@ -14,45 +40,21 @@ export default async function Home() {
   const berita = Array.isArray(beritaData) ? beritaData : [];
   const fasilitas = Array.isArray(fasilitasData) ? fasilitasData : [];
 
-  const beritaTerbaru = berita.slice(0, 3);
+  const beritaTampil = berita.slice(0, 7);
+  const beritaUtama = beritaTampil[0];
+  const beritaSamping = beritaTampil.slice(1, 7);
+
   const fasilitasTampil = fasilitas.slice(0, 6);
 
   return (
     <>
-      <section
-        className="hero"
-        style={{
-          backgroundImage: sekolah?.background_hero
-            ? `linear-gradient(rgba(10, 30, 50, 0.65), rgba(10, 30, 50, 0.65)), url("${getMediaUrl(sekolah.background_hero)}")`
-            : undefined,
-        }}
-      >
-        <div className="container hero-content">
-          <span className="hero-label">
-            SELAMAT DATANG DI WEBSITE RESMI
-          </span>
+      <HeroCarousel
+        slides={sekolah?.slides}
+        nama={sekolah?.nama_sekolah}
+        deskripsi={sekolah?.deskripsi}
+      />
 
-          <h1>
-            {sekolah?.nama_sekolah || "Website Sekolah"}
-          </h1>
-
-          <p>
-            {sekolah?.deskripsi ||
-              "Membangun generasi cerdas, berkarakter, dan berprestasi."}
-          </p>
-
-          <div className="hero-actions">
-            <Link href="/profil" className="btn-primary">
-              Mengenal Sekolah
-            </Link>
-
-            <Link href="/berita" className="btn-outline">
-              Lihat Berita
-            </Link>
-          </div>
-        </div>
-      </section>
-
+      {/* SECTION BERITA */}
       <section className="news-section">
         <div className="container">
           <div className="section-heading">
@@ -61,55 +63,62 @@ export default async function Home() {
               <h2>Berita Sekolah</h2>
               <p>Informasi dan kegiatan terbaru dari sekolah kami.</p>
             </div>
-
-            <Link href="/berita" className="view-all">
+              <Link href="/berita" className="view-all">
               Lihat Semua Berita →
             </Link>
           </div>
 
-          {beritaTerbaru.length > 0 ? (
-            <div className="news-grid">
-              {beritaTerbaru.map((item) => (
-                <article className="news-card" key={item.id}>
-                  {item.gambar ? (
-                    <img
-                      src={getMediaUrl(item.gambar)}
-                      alt={item.judul}
-                      className="news-image"
+          {beritaTampil.length > 0 ? (
+            <>
+              <div className="news-featured-layout">
+                {/* BERITA UTAMA */}
+                {beritaUtama && (
+                  <Link
+                    href={`/berita/${beritaUtama.slug}`}
+                    className="news-featured"
+                  >
+                    <NewsImage
+                      item={beritaUtama}
+                      className="news-featured-image"
                     />
-                  ) : (
-                    <div className="news-placeholder">
-                      Berita Sekolah
+
+                    <div className="news-featured-overlay">
+                      <span className="news-featured-label">
+                        ✦ Berita Terbaru
+                      </span>
+
+                      <div className="news-featured-info">
+                        <h3>{beritaUtama.judul}</h3>
+                        <p>{beritaUtama.ringkasan}</p>
+                        <span className="news-featured-date">
+                          ▦ {formatTanggal(beritaUtama.tanggal_publikasi)}
+                        </span>
+                      </div>
                     </div>
-                  )}
+                  </Link>
+                )}
 
-                  <div className="news-body">
-                    <span className="news-date">
-                      {item.tanggal_publikasi
-                        ? new Date(item.tanggal_publikasi).toLocaleDateString(
-                            "id-ID",
-                            {
-                              day: "numeric",
-                              month: "long",
-                              year: "numeric",
-                            }
-                          )
-                        : "Tanggal belum tersedia"}
-                    </span>
+                {/* ENAM BERITA DI SAMPING */}
+                {beritaSamping.length > 0 && (
+                  <div className="news-side-grid">
+                    {beritaSamping.map((item) => (
+                      <article className="news-side-item" key={item.id}>
+                        <span className="news-date">
+                          {formatTanggal(item.tanggal_publikasi)}
+                        </span>
 
-                    <h3>{item.judul}</h3>
-                    <p>{item.ringkasan}</p>
+                        <Link href={`/berita/${item.slug}`}>
+                          <h3>{item.judul}</h3>
+                        </Link>
 
-                    <Link
-                      href={`/berita/${item.slug}`}
-                      className="news-link"
-                    >
-                      Baca Selengkapnya →
-                    </Link>
+                        <p>{item.ringkasan}</p>
+                      </article>
+                    ))}
                   </div>
-                </article>
-              ))}
-            </div>
+                )}
+              </div>
+
+            </>
           ) : (
             <p className="empty-news">
               Belum ada berita yang dipublikasikan.
@@ -118,6 +127,7 @@ export default async function Home() {
         </div>
       </section>
 
+      {/* SECTION FASILITAS */}
       <section className="fasilitas-section">
         <div className="container">
           <div className="section-heading">

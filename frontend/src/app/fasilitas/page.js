@@ -1,9 +1,10 @@
 
-import { getFasilitas, getMediaUrl } from "@/services/akademikService";
-import Link from "next/link";
+import { getFasilitas } from "@/services/akademikService";
+import FasilitasPagination from "@/components/FasilitasPagination";
 
 export default async function FasilitasPage() {
-  const fasilitas = await getFasilitas();
+  const fasilitasData = await getFasilitas();
+  const fasilitas = Array.isArray(fasilitasData) ? fasilitasData : [];
 
   return (
     <>
@@ -31,36 +32,7 @@ export default async function FasilitasPage() {
           </div>
 
           {fasilitas.length > 0 ? (
-            <div className="fasilitas-grid">
-              {fasilitas.map((item) => (
-                <article className="fasilitas-card" key={item.id}>
-                  {item.gambar ? (
-                    <Link href={`/fasilitas/${item.slug}`}>
-                      <img
-                        src={getMediaUrl(item.gambar)}
-                        alt={item.nama}
-                        className="fasilitas-image"
-                      />
-                    </Link>
-                  ) : (
-                    <div className="fasilitas-placeholder">
-                      Fasilitas Sekolah
-                    </div>
-                  )}
-
-                  <div className="fasilitas-body">
-                    <Link href={`/fasilitas/${item.slug}`}>
-                      <h3>{item.nama}</h3>
-                    </Link>
-                    {item.deskripsi && (
-                      <p className="fasilitas-description">
-                        {item.deskripsi}
-                      </p>
-                    )}
-                  </div>
-                </article>
-              ))}
-            </div>
+            <FasilitasPagination fasilitas={fasilitas} />
           ) : (
             <p className="empty-news">
               Belum ada fasilitas yang tersedia.
