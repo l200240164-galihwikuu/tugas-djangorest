@@ -1,425 +1,519 @@
 [
-  {
-    "model": "profil_sekolah.profilsekolah",
-    "pk": 1,
-    "fields": {
-      "nama_sekolah": "SMA Muhammadiyah 3 Karanganyar",
-      "nama_singkat": "SMA Muh 3",
-      "deskripsi": "ini adalah website sekolah sma muh 3 karanganyar",
-      "sejarah": "dibangun pada tahun 1987",
-      "visi": "test visi",
-      "misi": "test misi",
-      "logo": "sekolah/logo/Logo_Muhammadiyah.png",
-      "background_hero": "sekolah/hero/Gambar-WhatsApp-2024-06-30-pukul-15.18.13_3b16425a-780x470.jpg",
-      "alamat": "Karanganyar, Jawa Tengah",
-      "email": "smamuh3@gmail.com",
-      "nomor_telepon": "085642362610",
-      "latitude": "2.0000000",
-      "longitude": "3.0000000",
-      "google_maps_url": "https://maps.app.goo.gl/qCMS7Urb2cX4X9YVA",
-      "diperbarui_pada": "2026-12-05T03:44:36.037Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 2,
-    "fields": {
-      "nama": "AC Setiap kelas",
-      "slug": null,
-      "gambar": "fasilitas/unnamed_2.jpg",
-      "deskripsi": "",
-      "aktif": true,
-      "urutan": 0,
-      "dibuat_pada": "2026-12-04T17:08:31.148Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 1,
-    "fields": {
-      "nama": "Komputer",
-      "slug": null,
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "",
-      "aktif": true,
-      "urutan": 0,
-      "dibuat_pada": "2026-12-04T17:08:10.789Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 3,
-    "fields": {
-      "nama": "Ruang Kelas",
-      "slug": "ruang-kelas",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Ruang kelas yang nyaman dan berkelas dengan AC dan LCD proyector.",
-      "aktif": true,
-      "urutan": 1,
-      "dibuat_pada": "2026-12-05T03:44:36.054Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 4,
-    "fields": {
-      "nama": "Laboratorium IPA",
-      "slug": "laboratorium-ipa",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Laboratorium lengkap untuk praktikum ilmu pengetahuan alam.",
-      "aktif": true,
-      "urutan": 2,
-      "dibuat_pada": "2026-12-05T03:44:36.060Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 5,
-    "fields": {
-      "nama": "Perpustakaan",
-      "slug": "perpustakaan",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Perpustakaan dengan beragam koleksi buku dan ruang baca yang nyaman.",
-      "aktif": true,
-      "urutan": 3,
-      "dibuat_pada": "2026-12-05T03:44:36.063Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 6,
-    "fields": {
-      "nama": "Lapangan Olahraga",
-      "slug": "lapangan-olahraga",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Lapangan futsal dan bola Basket untuk kegiatan olahraga siswa.",
-      "aktif": true,
-      "urutan": 4,
-      "dibuat_pada": "2026-12-05T03:44:36.066Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 7,
-    "fields": {
-      "nama": "Ruang Komputer",
-      "slug": "ruang-komputer",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Lab komputer dengan koneksi internet cepat untuk pembelajaran digital.",
-      "aktif": true,
-      "urutan": 5,
-      "dibuat_pada": "2026-12-05T03:44:36.068Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 8,
-    "fields": {
-      "nama": "Kantin Sekolah",
-      "slug": "kantin-sekolah",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Kantin yang menyediakan makanan dan minuman sehat dan terjangkau.",
-      "aktif": true,
-      "urutan": 6,
-      "dibuat_pada": "2026-12-05T03:44:36.071Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 9,
-    "fields": {
-      "nama": "Auditorium Sekolah",
-      "slug": "auditorium-sekolah",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Auditorium luas untuk kegiatan upacara, pertemuan, dan pembelajaran besar.",
-      "aktif": true,
-      "urutan": 7,
-      "dibuat_pada": "2026-12-05T03:44:36.073Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 10,
-    "fields": {
-      "nama": "Ruang BK",
-      "slug": "ruang-bk",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Ruang Bimbingan Konseling untuk konsultasi siswa.",
-      "aktif": true,
-      "urutan": 8,
-      "dibuat_pada": "2026-12-05T03:44:36.076Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 11,
-    "fields": {
-      "nama": "Ruang UKS",
-      "slug": "ruang-uks",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Ruang Unit Kesehatan Sekolah untuk perawatan pertama.",
-      "aktif": true,
-      "urutan": 9,
-      "dibuat_pada": "2026-12-05T03:44:36.078Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 12,
-    "fields": {
-      "nama": "Parkir Sepeda Motor",
-      "slug": "parkir-sepeda-motor",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Area parkir luas untuk sepeda motor siswa dan guru.",
-      "aktif": true,
-      "urutan": 10,
-      "dibuat_pada": "2026-12-05T03:44:36.080Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 13,
-    "fields": {
-      "nama": "Toilet Siswa",
-      "slug": "toilet-siswa",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Fasilitas toilet yang bersih dan nyaman untuk siswa.",
-      "aktif": true,
-      "urutan": 11,
-      "dibuat_pada": "2026-12-05T03:44:36.083Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 14,
-    "fields": {
-      "nama": "Ruang Tata Usaha",
-      "slug": "ruang-tata-usaha",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Ruang administrasi sekolah untuk pelayanan administrasi.",
-      "aktif": true,
-      "urutan": 12,
-      "dibuat_pada": "2026-12-05T03:44:36.085Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 15,
-    "fields": {
-      "nama": "Taman Sekolah",
-      "slug": "taman-sekolah",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Taman hijau sebagai tempat istirahat dan pelestarian lingkungan.",
-      "aktif": true,
-      "urutan": 13,
-      "dibuat_pada": "2026-12-05T03:44:36.089Z"
-    }
-  },
-  {
-    "model": "akademik.fasilitas",
-    "pk": 16,
-    "fields": {
-      "nama": "Ruang Perpustakaan Digital",
-      "slug": "ruang-perpustakaan-digital",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Ruang perpustakaan dengan akses komputer dan internet.",
-      "aktif": true,
-      "urutan": 14,
-      "dibuat_pada": "2026-12-05T03:44:36.092Z"
-    }
-  },
-  {
-    "model": "akademik.guru",
-    "pk": 1,
-    "fields": {
-      "nama": "Galih Wiku Dhamar Aji",
-      "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
-      "jabatan": "Kepala Sekolah",
-      "mata_pelajaran": "Fisika",
-      "deskripsi": "",
-      "urutan": 0,
-      "aktif": true,
-      "dibuat_pada": "2026-12-04T16:33:07.791Z"
-    }
-  },
-  {
-    "model": "akademik.guru",
-    "pk": 2,
-    "fields": {
-      "nama": "Budi Santoso, S.Pd",
-      "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
-      "jabatan": "Kepala Sekolah",
-      "mata_pelajaran": "Matematika",
-      "deskripsi": "Penggemar matematika yang gigih dan menyemangati siswa untuk berprestasi.",
-      "urutan": 1,
-      "aktif": true,
-      "dibuat_pada": "2026-12-05T03:44:36.096Z"
-    }
-  },
-  {
-    "model": "akademik.guru",
-    "pk": 3,
-    "fields": {
-      "nama": "Siti Rahayu, S.Pd",
-      "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
-      "jabatan": "Wakil Kepala Sekolah",
-      "mata_pelajaran": "Bahasa Indonesia",
-      "deskripsi": "Guru bahasa Indonesia yang tekun dan penuh semangat.",
-      "urutan": 2,
-      "aktif": true,
-      "dibuat_pada": "2026-12-05T03:44:36.099Z"
-    }
-  },
-  {
-    "model": "akademik.guru",
-    "pk": 4,
-    "fields": {
-      "nama": "Ahmad Hidayat, S.Pd",
-      "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
-      "jabatan": "Guru Mapel",
-      "mata_pelajaran": "IPA",
-      "deskripsi": "Guru IPA yang suka praktikum dan eksperimen di laboratorium.",
-      "urutan": 3,
-      "aktif": true,
-      "dibuat_pada": "2026-12-05T03:44:36.102Z"
-    }
-  },
-  {
-    "model": "akademik.guru",
-    "pk": 5,
-    "fields": {
-      "nama": "Dewi Lestari, S.Pd",
-      "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
-      "jabatan": "Guru Mapel",
-      "mata_pelajaran": "Bahasa Inggris",
-      "deskripsi": "Guru bahasa Inggris yang aktif dalam lomba bahasa.",
-      "urutan": 4,
-      "aktif": true,
-      "dibuat_pada": "2026-12-05T03:44:36.105Z"
-    }
-  },
-  {
-    "model": "akademik.ekstrakurikuler",
-    "pk": 3,
-    "fields": {
-      "nama": "Basket",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Kegiatan olahraga basket untuk siswa.",
-      "jadwal": "Rabu 15.00 - 17.00",
-      "pembina": "Pak Ahmad Hidayat",
-      "aktif": true,
-      "dibuat_pada": "2026-12-05T03:44:36.117Z"
-    }
-  },
-  {
-    "model": "akademik.ekstrakurikuler",
-    "pk": 2,
-    "fields": {
-      "nama": "PMR",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Palang Merah Remaja sekolah untuk kesiapsiagaan.",
-      "jadwal": "Senin 14.00 - 16.00",
-      "pembina": "Bu Siti Rahayu",
-      "aktif": true,
-      "dibuat_pada": "2026-12-05T03:44:36.114Z"
-    }
-  },
-  {
-    "model": "akademik.ekstrakurikuler",
-    "pk": 1,
-    "fields": {
-      "nama": "Pramuka",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Kegiatan pramuka rutin setiap hari Sabtu.",
-      "jadwal": "Sabtu 07.00 - 11.00",
-      "pembina": "Pak Budi Santoso",
-      "aktif": true,
-      "dibuat_pada": "2026-12-05T03:44:36.108Z"
-    }
-  },
-  {
-    "model": "akademik.ekstrakurikuler",
-    "pk": 4,
-    "fields": {
-      "nama": "Tari Tradisional",
-      "gambar": "fasilitas/unnamed_1.jpg",
-      "deskripsi": "Pelatihan tari tradisional Nusantara.",
-      "jadwal": "Jumat 14.00 - 16.00",
-      "pembina": "Bu Dewi Lestari",
-      "aktif": true,
-      "dibuat_pada": "2026-12-05T03:44:36.120Z"
-    }
-  },
-  {
-    "model": "berita.berita",
-    "pk": 4,
-    "fields": {
-      "judul": "Beasiswa Prestasi untuk Siswa Berprestasi",
-      "slug": "beasiswa-prestasi-untuk-siswa-berprestasi",
-      "gambar": "berita/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
-      "ringkasan": "Program beasiswa prestasi diberikan kepada siswa yang memiliki nilai rapor di atas 85.",
-      "isi": "Beasiswa diberikan dalam bentuk potongan SPP sebesar 50 persen.",
-      "tanggal_publikasi": "2026-12-05T03:44:36.123Z",
-      "status": true,
-      "dibuat_pada": "2026-12-05T03:44:36.129Z",
-      "diperbarui_pada": "2026-12-05T03:44:36.129Z"
-    }
-  },
-  {
-    "model": "berita.berita",
-    "pk": 3,
-    "fields": {
-      "judul": "Pengajian Kelas Rutin di Masa Pandemi",
-      "slug": "pengajian-kelas-rutin-di-masa-pandemi",
-      "gambar": "berita/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
-      "ringkasan": "Pengajian kelas rutin dilaksanakan setiap hari Jumat pukul 14.00 WIB di aula sekolah.",
-      "isi": "Pengajian dihadiri oleh seluruh warga kelas dan wali murid.",
-      "tanggal_publikasi": "2026-12-05T03:44:36.123Z",
-      "status": true,
-      "dibuat_pada": "2026-12-05T03:44:36.127Z",
-      "diperbarui_pada": "2026-12-05T03:44:36.127Z"
-    }
-  },
-  {
-    "model": "berita.berita",
-    "pk": 2,
-    "fields": {
-      "judul": "Lomba Siswa SMA Muhammadiyah 2 Gemolong Raih Juara 1",
-      "slug": "lomba-siswa-sma-muhammadiyah-2-gemolong-raih-juara-1",
-      "gambar": "berita/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
-      "ringkasan": "Siswa kelas XII IPA berhasil meraih juara 1 dalam lomba karya ilmiah tingkat kabupaten.",
-      "isi": "Kegiatan lomba siswa diikuti oleh berbagai sekolah di wilayah Kabupaten Sragen.",
-      "tanggal_publikasi": "2026-12-05T03:44:36.123Z",
-      "status": true,
-      "dibuat_pada": "2026-12-05T03:44:36.123Z",
-      "diperbarui_pada": "2026-12-05T03:44:36.123Z"
-    }
-  },
-  {
-    "model": "berita.berita",
-    "pk": 1,
-    "fields": {
-      "judul": "siswa tkr menang lomba",
-      "slug": "siswa-tkr-menang-lomba",
-      "gambar": "berita/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
-      "ringkasan": "dadad",
-      "isi": "adadaa",
-      "tanggal_publikasi": "2026-12-04T16:06:57Z",
-      "status": true,
-      "dibuat_pada": "2026-12-04T16:07:00.587Z",
-      "diperbarui_pada": "2026-12-04T16:24:29.314Z"
-    }
-  },
-  {
-    "model": "kontak.pesankontak",
-    "pk": 1,
-    "fields": {
-      "nama": "Galih Wiku Dhamar Aji",
-      "email": "galihwiku12345@gmail.com",
-      "subjek": "hai",
-      "pesan": "test kontak",
-      "sudah_dibaca": false,
-      "dibuat_pada": "2026-12-04T16:35:23.313Z"
-    }
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$DHujOYPY5bgWMcIqV3BmXf$bneCmk+VvlGNVlNt4MPcqEDGsFJCGLM/whUDc6N/fLE=",
+    "last_login": "2026-12-05T07:59:51.138Z",
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-05T07:59:37.015Z",
+    "groups": [],
+    "user_permissions": []
   }
+},
+{
+  "model": "sessions.session",
+  "pk": "cqeae4v2oxg6m77cyv6fquwr8gbcxj62",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSEww0Bw6d5vIMNLqoYmpV0Z_12bdKHbe865LxF4W1vYRlnClMVZaHH63SKnR-k7yHfut1mmua_LFOWuyIMOeZ1zeV4O9--g8WjfmisnJGIFKZJzVgFg8oAEiNoX7bhWU7Vna9GRscpYzMTAVIFMzOL9AcgFNv8:1xZkgR:GHbwHUJc8zS61wNMiH8TJ6opir_CH-h-ppFe2TOfkrQ",
+    "expire_date": "2026-12-19T07:59:51.143Z"
+  }
+},
+{
+  "model": "profil_sekolah.heroslide",
+  "pk": 4,
+  "fields": {
+    "sekolah": 1,
+    "image": "sekolah/hero/IMG_9625_wtK8WF0.jpeg",
+    "caption": "",
+    "order": 0,
+    "is_active": true,
+    "created_at": "2026-12-05T18:07:25.422Z"
+  }
+},
+{
+  "model": "profil_sekolah.heroslide",
+  "pk": 5,
+  "fields": {
+    "sekolah": 1,
+    "image": "sekolah/hero/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
+    "caption": "",
+    "order": 0,
+    "is_active": true,
+    "created_at": "2026-12-05T18:07:25.426Z"
+  }
+},
+{
+  "model": "profil_sekolah.profilsekolah",
+  "pk": 1,
+  "fields": {
+    "nama_sekolah": "SMA MUHAMMADIYAH 5 KARANGANYAR",
+    "nama_singkat": "SMA Muh 5",
+    "deskripsi": "INSAN YANG ISLAMI, MANDIRI, BERAKHLAQUL KARIMAH, BERWAWASAN GLOBAL",
+    "tentang_sekolah": "ini tentang sekolah SMA Muhammadiyah 5 Karanganyar",
+    "sejarah": "dibangun pada tahun 1987",
+    "visi": "test visi",
+    "misi": "test misi",
+    "logo": "sekolah/logo/Logo_Muhammadiyah.png",
+    "alamat": "Karanganyar, Jawa Tengah",
+    "email": "smamuh3@gmail.com",
+    "nomor_telepon": "085642362610",
+    "latitude": "2.0000000",
+    "longitude": "3.0000000",
+    "google_maps_url": "https://maps.app.goo.gl/qCMS7Urb2cX4X9YVA",
+    "diperbarui_pada": "2026-12-05T19:41:15.953Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 1,
+  "fields": {
+    "judul": "siswa tkr menang lomba",
+    "slug": "siswa-tkr-menang-lomba",
+    "gambar": "berita/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
+    "ringkasan": "dadad",
+    "isi": "adadaa",
+    "tanggal_publikasi": "2026-12-04T16:06:57Z",
+    "status": true,
+    "dibuat_pada": "2026-12-04T16:07:00.587Z",
+    "diperbarui_pada": "2026-12-04T16:24:29.314Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 2,
+  "fields": {
+    "judul": "Lomba Siswa SMA Muhammadiyah 2 Gemolong Raih Juara 1",
+    "slug": "lomba-siswa-sma-muhammadiyah-2-gemolong-raih-juara-1",
+    "gambar": "berita/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
+    "ringkasan": "Siswa kelas XII IPA berhasil meraih juara 1 dalam lomba karya ilmiah tingkat kabupaten.",
+    "isi": "Kegiatan lomba siswa diikuti oleh berbagai sekolah di wilayah Kabupaten Sragen.",
+    "tanggal_publikasi": "2026-12-05T03:44:36.123Z",
+    "status": true,
+    "dibuat_pada": "2026-12-05T03:44:36.123Z",
+    "diperbarui_pada": "2026-12-05T03:44:36.123Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 3,
+  "fields": {
+    "judul": "Pengajian Kelas Rutin di Masa Pandemi",
+    "slug": "pengajian-kelas-rutin-di-masa-pandemi",
+    "gambar": "berita/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
+    "ringkasan": "Pengajian kelas rutin dilaksanakan setiap hari Jumat pukul 14.00 WIB di aula sekolah.",
+    "isi": "Pengajian dihadiri oleh seluruh warga kelas dan wali murid.",
+    "tanggal_publikasi": "2026-12-05T03:44:36.123Z",
+    "status": true,
+    "dibuat_pada": "2026-12-05T03:44:36.127Z",
+    "diperbarui_pada": "2026-12-05T03:44:36.127Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 4,
+  "fields": {
+    "judul": "Beasiswa Prestasi untuk Siswa Berprestasi",
+    "slug": "beasiswa-prestasi-untuk-siswa-berprestasi",
+    "gambar": "berita/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
+    "ringkasan": "Program beasiswa prestasi diberikan kepada siswa yang memiliki nilai rapor di atas 85.",
+    "isi": "Beasiswa diberikan dalam bentuk potongan SPP sebesar 50 persen.",
+    "tanggal_publikasi": "2026-12-05T03:44:36.123Z",
+    "status": true,
+    "dibuat_pada": "2026-12-05T03:44:36.129Z",
+    "diperbarui_pada": "2026-12-05T03:44:36.129Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 5,
+  "fields": {
+    "judul": "Peringatan Hari Pendidikan Nasional dan Prestasi Gemilang Siswa",
+    "slug": "peringatan-hari-pendidikan-nasional-dan-prestasi-gemilang-siswa",
+    "gambar": "berita/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
+    "ringkasan": "SMA sukses menyelenggarakan upacara Hardiknas sekaligus memberikan penghargaan kepada siswa-siswi berprestasi.",
+    "isi": "Peringatan Hari Pendidikan Nasional tahun ini di lingkungan sekolah berlangsung dengan khidmat dan meriah. Acara dimulai pukul 07.00 WIB di lapangan utama sekolah dengan inspektur upacara Kepala Sekolah. Dalam amanatnya, beliau menyampaikan pentingnya menjaga semangat belajar, berakhlak mulia, serta mengembangkan keterampilan di era digital. Selain upacara, acara juga dimeriahkan dengan penyerahan piala dan piagam penghargaan kepada puluhan siswa yang telah menjuarai berbagai kompetisi akademik maupun non-akademik tingkat kabupaten hingga nasional. Kegiatan ditutup dengan penampilan seni tari tradisional dan paduan suara dari ekstrakurikuler sekolah.",
+    "tanggal_publikasi": "2026-12-05T18:57:59.722Z",
+    "status": true,
+    "dibuat_pada": "2026-12-05T18:57:59.748Z",
+    "diperbarui_pada": "2026-12-05T18:57:59.748Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 6,
+  "fields": {
+    "judul": "Workshop Digital Marketing dan Kewirausahaan Siswa",
+    "slug": "workshop-digital-marketing-dan-kewirausahaan-siswa",
+    "gambar": "berita/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
+    "ringkasan": "Membekali siswa dengan keterampilan wirausaha digital modern melalui workshop interaktif bersama praktisi.",
+    "isi": "Sebagai bagian dari program pengembangan keterampilan abad 21, sekolah mengadakan workshop kewirausahaan dan digital marketing bagi seluruh siswa kelas XI. Kegiatan ini menghadirkan narasumber ahli di bidang pemasaran digital dan pengusaha muda sukses. Para peserta diajak memahami dasar-dasar pembuatan konten promosi, strategi penjualan melalui media sosial, serta manajemen keuangan sederhana untuk usaha rintisan (startup). Antusiasme siswa terlihat sangat tinggi saat sesi praktik pembuatan toko online dan diskusi interaktif. Kepala sekolah berharap melalui kegiatan ini, lulusan sekolah tidak hanya siap melanjutkan kuliah tetapi juga siap mandiri secara finansial.",
+    "tanggal_publikasi": "2026-12-05T18:57:59.722Z",
+    "status": true,
+    "dibuat_pada": "2026-12-05T18:57:59.763Z",
+    "diperbarui_pada": "2026-12-05T18:57:59.763Z"
+  }
+},
+{
+  "model": "berita.berita",
+  "pk": 7,
+  "fields": {
+    "judul": "Kegiatan Bakti Sosial dan Santunan Anak Yatim oleh OSIS",
+    "slug": "kegiatan-bakti-sosial-dan-santunan-anak-yatim-oleh-osis",
+    "gambar": "berita/news.ums_.ac_.id-UMS-Apresiasi-Kontribusi-Persyarikatan-Muhammadiyah-Se-Solo-Raya-2.jpeg",
+    "ringkasan": "OSIS sekolah menyelenggarakan bakti sosial ke panti asuhan setempat sebagai wujud kepedulian sosial.",
+    "isi": "Menumbuhkan jiwa empati dan kepedulian sosial terhadap sesama, pengurus OSIS bersama perwakilan guru mengadakan kegiatan bakti sosial ke panti asuhan di sekitar wilayah sekolah. Bantuan yang disalurkan berupa paket sembako, buku tulis, pakaian layak pakai, serta santunan dana yang dikumpulkan dari sumbangan sukarela siswa, guru, dan para orang tua murid. Rangkaian acara diisi dengan doa bersama, permainan edukatif, dan ramah tamah bersama anak-anak panti asuhan. Kegiatan sosial semacam ini rutin diadakan setiap semester sebagai sarana pembelajaran karakter nyata bagi para peserta didik.",
+    "tanggal_publikasi": "2026-12-05T18:57:59Z",
+    "status": true,
+    "dibuat_pada": "2026-12-05T18:57:59.772Z",
+    "diperbarui_pada": "2026-12-05T19:44:26.807Z"
+  }
+},
+{
+  "model": "akademik.guru",
+  "pk": 1,
+  "fields": {
+    "nama": "Galih Wiku Dhamar Aji",
+    "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
+    "jabatan": "Kepala Sekolah",
+    "mata_pelajaran": "Fisika",
+    "deskripsi": "",
+    "urutan": 0,
+    "aktif": true,
+    "dibuat_pada": "2026-12-04T16:33:07.791Z"
+  }
+},
+{
+  "model": "akademik.guru",
+  "pk": 2,
+  "fields": {
+    "nama": "Budi Santoso, S.Pd",
+    "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
+    "jabatan": "Kepala Sekolah",
+    "mata_pelajaran": "Matematika",
+    "deskripsi": "Penggemar matematika yang gigih dan menyemangati siswa untuk berprestasi.",
+    "urutan": 1,
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.096Z"
+  }
+},
+{
+  "model": "akademik.guru",
+  "pk": 3,
+  "fields": {
+    "nama": "Siti Rahayu, S.Pd",
+    "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
+    "jabatan": "Wakil Kepala Sekolah",
+    "mata_pelajaran": "Bahasa Indonesia",
+    "deskripsi": "Guru bahasa Indonesia yang tekun dan penuh semangat.",
+    "urutan": 2,
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.099Z"
+  }
+},
+{
+  "model": "akademik.guru",
+  "pk": 4,
+  "fields": {
+    "nama": "Ahmad Hidayat, S.Pd",
+    "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
+    "jabatan": "Guru Mapel",
+    "mata_pelajaran": "IPA",
+    "deskripsi": "Guru IPA yang suka praktikum dan eksperimen di laboratorium.",
+    "urutan": 3,
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.102Z"
+  }
+},
+{
+  "model": "akademik.guru",
+  "pk": 5,
+  "fields": {
+    "nama": "Dewi Lestari, S.Pd",
+    "foto": "guru/WhatsApp_Image_2026-11-28_at_19.52.22.jpeg",
+    "jabatan": "Guru Mapel",
+    "mata_pelajaran": "Bahasa Inggris",
+    "deskripsi": "Guru bahasa Inggris yang aktif dalam lomba bahasa.",
+    "urutan": 4,
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.105Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 1,
+  "fields": {
+    "nama": "Pramuka",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Kegiatan pramuka rutin setiap hari Sabtu.",
+    "jadwal": "Sabtu 07.00 - 11.00",
+    "pembina": "Pak Budi Santoso",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.108Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 2,
+  "fields": {
+    "nama": "PMR",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Palang Merah Remaja sekolah untuk kesiapsiagaan.",
+    "jadwal": "Senin 14.00 - 16.00",
+    "pembina": "Bu Siti Rahayu",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.114Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 3,
+  "fields": {
+    "nama": "Basket",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Kegiatan olahraga basket untuk siswa.",
+    "jadwal": "Rabu 15.00 - 17.00",
+    "pembina": "Pak Ahmad Hidayat",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.117Z"
+  }
+},
+{
+  "model": "akademik.ekstrakurikuler",
+  "pk": 4,
+  "fields": {
+    "nama": "Tari Tradisional",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Pelatihan tari tradisional Nusantara.",
+    "jadwal": "Jumat 14.00 - 16.00",
+    "pembina": "Bu Dewi Lestari",
+    "aktif": true,
+    "dibuat_pada": "2026-12-05T03:44:36.120Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 1,
+  "fields": {
+    "nama": "Komputer",
+    "slug": null,
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "",
+    "aktif": true,
+    "urutan": 0,
+    "dibuat_pada": "2026-12-04T17:08:10.789Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 2,
+  "fields": {
+    "nama": "AC Setiap kelas",
+    "slug": null,
+    "gambar": "fasilitas/unnamed_2.jpg",
+    "deskripsi": "",
+    "aktif": true,
+    "urutan": 0,
+    "dibuat_pada": "2026-12-04T17:08:31.148Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 3,
+  "fields": {
+    "nama": "Ruang Kelas",
+    "slug": "ruang-kelas",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Ruang kelas yang nyaman dan berkelas dengan AC dan LCD proyector.",
+    "aktif": true,
+    "urutan": 1,
+    "dibuat_pada": "2026-12-05T03:44:36.054Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 4,
+  "fields": {
+    "nama": "Laboratorium IPA",
+    "slug": "laboratorium-ipa",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Laboratorium lengkap untuk praktikum ilmu pengetahuan alam.",
+    "aktif": true,
+    "urutan": 2,
+    "dibuat_pada": "2026-12-05T03:44:36.060Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 5,
+  "fields": {
+    "nama": "Perpustakaan",
+    "slug": "perpustakaan",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Perpustakaan dengan beragam koleksi buku dan ruang baca yang nyaman.",
+    "aktif": true,
+    "urutan": 3,
+    "dibuat_pada": "2026-12-05T03:44:36.063Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 6,
+  "fields": {
+    "nama": "Lapangan Olahraga",
+    "slug": "lapangan-olahraga",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Lapangan futsal dan bola Basket untuk kegiatan olahraga siswa.",
+    "aktif": true,
+    "urutan": 4,
+    "dibuat_pada": "2026-12-05T03:44:36.066Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 7,
+  "fields": {
+    "nama": "Ruang Komputer",
+    "slug": "ruang-komputer",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Lab komputer dengan koneksi internet cepat untuk pembelajaran digital.",
+    "aktif": true,
+    "urutan": 5,
+    "dibuat_pada": "2026-12-05T03:44:36.068Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 8,
+  "fields": {
+    "nama": "Kantin Sekolah",
+    "slug": "kantin-sekolah",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Kantin yang menyediakan makanan dan minuman sehat dan terjangkau.",
+    "aktif": true,
+    "urutan": 6,
+    "dibuat_pada": "2026-12-05T03:44:36.071Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 9,
+  "fields": {
+    "nama": "Auditorium Sekolah",
+    "slug": "auditorium-sekolah",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Auditorium luas untuk kegiatan upacara, pertemuan, dan pembelajaran besar.",
+    "aktif": true,
+    "urutan": 7,
+    "dibuat_pada": "2026-12-05T03:44:36.073Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 10,
+  "fields": {
+    "nama": "Ruang BK",
+    "slug": "ruang-bk",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Ruang Bimbingan Konseling untuk konsultasi siswa.",
+    "aktif": true,
+    "urutan": 8,
+    "dibuat_pada": "2026-12-05T03:44:36.076Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 11,
+  "fields": {
+    "nama": "Ruang UKS",
+    "slug": "ruang-uks",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Ruang Unit Kesehatan Sekolah untuk perawatan pertama.",
+    "aktif": true,
+    "urutan": 9,
+    "dibuat_pada": "2026-12-05T03:44:36.078Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 12,
+  "fields": {
+    "nama": "Parkir Sepeda Motor",
+    "slug": "parkir-sepeda-motor",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Area parkir luas untuk sepeda motor siswa dan guru.",
+    "aktif": true,
+    "urutan": 10,
+    "dibuat_pada": "2026-12-05T03:44:36.080Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 13,
+  "fields": {
+    "nama": "Toilet Siswa",
+    "slug": "toilet-siswa",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Fasilitas toilet yang bersih dan nyaman untuk siswa.",
+    "aktif": true,
+    "urutan": 11,
+    "dibuat_pada": "2026-12-05T03:44:36.083Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 14,
+  "fields": {
+    "nama": "Ruang Tata Usaha",
+    "slug": "ruang-tata-usaha",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Ruang administrasi sekolah untuk pelayanan administrasi.",
+    "aktif": true,
+    "urutan": 12,
+    "dibuat_pada": "2026-12-05T03:44:36.085Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 15,
+  "fields": {
+    "nama": "Taman Sekolah",
+    "slug": "taman-sekolah",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Taman hijau sebagai tempat istirahat dan pelestarian lingkungan.",
+    "aktif": true,
+    "urutan": 13,
+    "dibuat_pada": "2026-12-05T03:44:36.089Z"
+  }
+},
+{
+  "model": "akademik.fasilitas",
+  "pk": 16,
+  "fields": {
+    "nama": "Ruang Perpustakaan Digital",
+    "slug": "ruang-perpustakaan-digital",
+    "gambar": "fasilitas/unnamed_1.jpg",
+    "deskripsi": "Ruang perpustakaan dengan akses komputer dan internet.",
+    "aktif": true,
+    "urutan": 14,
+    "dibuat_pada": "2026-12-05T03:44:36.092Z"
+  }
+},
+{
+  "model": "kontak.pesankontak",
+  "pk": 1,
+  "fields": {
+    "nama": "Galih Wiku Dhamar Aji",
+    "email": "galihwiku12345@gmail.com",
+    "subjek": "hai",
+    "pesan": "test kontak",
+    "sudah_dibaca": false,
+    "dibuat_pada": "2026-12-04T16:35:23.313Z"
+  }
+}
 ]
