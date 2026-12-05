@@ -84,7 +84,7 @@ export default async function Home() {
 
                     <div className="news-featured-overlay">
                       <span className="news-featured-label">
-                        ✦ Berita Terbaru
+                        Berita Terbaru
                       </span>
 
                       <div className="news-featured-info">

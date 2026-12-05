@@ -647,6 +647,8 @@ img {
   white-space: nowrap;
 }
 
+
+
 /* BERITA UTAMA DAN SAMPING */
 
 .news-featured-layout {
@@ -696,13 +698,23 @@ img {
 }
 
 .news-featured-label {
-  align-self: flex-start;
-  background: white;
-  color: #278858;
-  padding: 6px 12px;
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  max-width: max-content;
+  padding: 8px 18px;
   border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  color: #ffffff;
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
 .news-featured-info h3 {
@@ -886,6 +898,14 @@ img {
 .navbar a,
 .footer a,
 .view-all {
+  transition: color 0.3s ease;
+}
+
+.view-all {
+  color: #2D8E59;
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: none;
   transition: color 0.3s ease;
 }
 
