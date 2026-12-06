@@ -65,7 +65,7 @@ export default async function Home() {
             </div>
               <Link href="/berita" className="view-all">
               Lihat Semua Berita →
-            </Link>
+            </Link> 
           </div>
 
           {beritaTampil.length > 0 ? (
@@ -133,7 +133,7 @@ export default async function Home() {
           <div className="section-heading">
             <div>
               <span className="section-label">FASILITAS SEKOLAH</span>
-              <h2>Fasilitas Kami</h2>
+              <h2>Fasilitas</h2>
               <p>
                 Beragam fasilitas pendukung untuk kenyamanan dan
                 kesuksesan belajar peserta didik.

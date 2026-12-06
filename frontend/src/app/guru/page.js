@@ -59,7 +59,7 @@ export default async function GuruPage() {
                   <div className="teacher-info">
                     <span className="teacher-position">
                       {item.jabatan}
-                    </span>
+                    </span> 
 
                     <h3>{item.nama}</h3>
 

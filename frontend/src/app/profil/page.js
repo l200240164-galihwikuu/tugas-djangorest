@@ -28,7 +28,7 @@ export default async function ProfilPage() {
         <div className="container">
 
           <div className="profile-intro">
-            <h2>TENTANG KAMI</h2>
+            <h2>TENTANG SEKOLAH</h2>
             <p>{sekolah.tentang_sekolah || "Deskripsi sekolah belum tersedia."}</p>
           </div>
 

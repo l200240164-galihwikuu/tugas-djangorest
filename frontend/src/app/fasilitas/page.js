@@ -11,7 +11,7 @@ export default async function FasilitasPage() {
       <section className="profile-hero">
         <div className="container">
           <span className="profile-label">FASILITAS SEKOLAH</span>
-          <h1>Fasilitas Kami</h1>
+          <h1>Fasilitas</h1>
           <p>
             Beragam fasilitas pendukung untuk kenyamanan dan
             kesuksesan belajar peserta didik.
