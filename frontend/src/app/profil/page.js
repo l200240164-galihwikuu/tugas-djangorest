@@ -40,13 +40,17 @@ export default async function ProfilPage() {
 
           <div className="profile-values">
             <article className="value-card">
-              <div className="value-icon">◎</div>
+              <div className="value-icon">
+                <i className="bi bi-eye-fill"></i>
+              </div>
               <h2>Visi</h2>
               <p>{sekolah.visi || "Informasi visi belum tersedia."}</p>
             </article>
 
             <article className="value-card">
-              <div className="value-icon">✦</div>
+              <div className="value-icon">
+                <i className="bi bi-bullseye"></i>
+              </div>
               <h2>Misi</h2>
               <p>{sekolah.misi || "Informasi misi belum tersedia."}</p>
             </article>

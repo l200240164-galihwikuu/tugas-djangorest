@@ -88,12 +88,7 @@ export default async function BeritaDetailPage({ params }) {
         <div className="article-layout">
 
           {/* KONTEN UTAMA */}
-          <article className="article-main">
-            {berita.ringkasan && (
-              <p className="article-summary">
-                {berita.ringkasan}
-              </p>
-            )}
+          <article className="article-main">  
 
             <div className="article-body">
               {berita.isi}

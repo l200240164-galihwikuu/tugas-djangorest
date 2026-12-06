@@ -22,15 +22,19 @@ export default async function Footer() {
 
           <h3>{sekolah?.nama_sekolah || "Website Sekolah"}</h3>
           
-          <div className="footer-contact-item">
-            <span className="footer-icon">☎</span>
-            <span>{sekolah?.nomor_telepon || "-"}</span>
-          </div>
+        <div className="footer-contact-item">
+          <span className="footer-icon">
+            <i className="bi bi-telephone-fill"></i>
+          </span>
+          <span>{sekolah?.nomor_telepon || "-"}</span>
+        </div>
 
-          <div className="footer-contact-item">
-            <span className="footer-icon">✉</span>
-            <span>{sekolah?.email || "-"}</span>
-          </div>
+        <div className="footer-contact-item">
+          <span className="footer-icon">
+            <i className="bi bi-envelope-fill"></i>
+          </span>
+          <span>{sekolah?.email || "-"}</span>
+        </div>
         </div>
 
         {/* NAVIGASI */}

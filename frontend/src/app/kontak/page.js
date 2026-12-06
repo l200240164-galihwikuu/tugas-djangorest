@@ -30,7 +30,9 @@ export default async function KontakPage() {
               </p>
 
               <div className="contact-detail">
-                <div className="contact-detail-icon">⌖</div>
+                <div className="contact-detail-icon">
+                  <i className="bi bi-geo-alt-fill"></i>
+                </div>
                 <div>
                   <h3>Alamat</h3>
                   <p>{sekolah?.alamat || "-"}</p>
@@ -38,7 +40,9 @@ export default async function KontakPage() {
               </div>
 
               <div className="contact-detail">
-                <div className="contact-detail-icon">@</div>
+                <div className="contact-detail-icon">
+                  <i className="bi bi-envelope-fill"></i>
+                </div>
                 <div>
                   <h3>Email</h3>
                   <p>{sekolah?.email || "-"}</p>
@@ -46,7 +50,9 @@ export default async function KontakPage() {
               </div>
 
               <div className="contact-detail">
-                <div className="contact-detail-icon">☎</div>
+                <div className="contact-detail-icon">
+                  <i className="bi bi-telephone-fill"></i>
+                </div>
                 <div>
                   <h3>Telepon</h3>
                   <p>{sekolah?.nomor_telepon || "-"}</p>
