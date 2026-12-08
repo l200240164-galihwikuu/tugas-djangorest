@@ -41,31 +41,30 @@ export default function BeritaList({ beritaAwal }) {
   return (
     <div className="news-list-container">
 
-      {/* HEADER DAN PENCARIAN STICKY */}
-      <div className="news-list-toolbar">
-        <div className="section-heading">
-          <div>
-            <span className="section-label">KABAR SEKOLAH</span>
-            <h2>Semua Berita</h2>
-            <p>
-              Temukan informasi terbaru seputar kegiatan sekolah.
-            </p>
-          </div>
+      {/* HEADER (scroll biasa) */}
+      <div className="section-heading">
+        <div>
+          <span className="section-label">KABAR SEKOLAH</span>
+          <h2>Semua Berita</h2>
+          <p>
+            Temukan informasi terbaru seputar kegiatan sekolah.
+          </p>
         </div>
-
-        <form className="news-search" onSubmit={handleSearch}>
-          <input
-            type="text"
-            placeholder="Cari judul berita..."
-            value={keyword}
-            onChange={(event) => setKeyword(event.target.value)}
-          />
-
-          <button type="submit" disabled={loading}>
-            {loading ? "Mencari..." : "Cari"}
-          </button>
-        </form>
       </div>
+
+      {/* PENCARIAN STICKY */}
+      <form className="news-search sticky-search" onSubmit={handleSearch}>
+        <input
+          type="text"
+          placeholder="Cari judul berita..."
+          value={keyword}
+          onChange={(event) => setKeyword(event.target.value)}
+        />
+
+        <button type="submit" disabled={loading}>
+          {loading ? "Mencari..." : "Cari"}
+        </button>
+      </form>
 
       {/* DAFTAR CARD BERITA */}
       {berita.length > 0 ? (
