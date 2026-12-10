@@ -55,7 +55,7 @@ Sebelum memulai, pastikan berikut sudah terinstall:
 ### 1. Clone repositori
 
 ```bash
-git clone <url-repositori>
+git clone https://github.com/l200240164-galihwikuu/tugas-djangorest
 cd "DJANGO REST"
 ```
 
